@@ -74,10 +74,13 @@
     }
 
     window.addEventListener("resize", measure);
-    window.addEventListener("pointermove", (event) => {
+    // Taps move the ripple too, so touch screens get the same response as a mouse.
+    const followPointer = (event) => {
       mouseX = event.clientX;
       mouseY = event.clientY;
-    }, { passive: true });
+    };
+    window.addEventListener("pointermove", followPointer, { passive: true });
+    window.addEventListener("pointerdown", followPointer, { passive: true });
     motion.addEventListener("change", syncAnimation);
     document.addEventListener("visibilitychange", syncAnimation);
     measure();
