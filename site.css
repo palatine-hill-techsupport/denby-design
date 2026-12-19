@@ -220,7 +220,7 @@ body[data-page="taixu"] .next-project{padding-top:20px}
 .menu-close{display:inline-flex;width:100%;min-height:52px;align-items:center;justify-content:center;border:1px solid var(--body);border-radius:8px;background:var(--dark-mid);color:var(--cream);font-weight:700;cursor:pointer}
 .mobile-menu-links{display:flex;flex-direction:column;gap:12px;margin-top:12px}
 .mobile-menu-links a{display:flex;min-height:60px;align-items:center;justify-content:space-between;gap:16px;border-radius:12px;background:var(--dark-mid);padding:16px;font-size:17px;text-decoration:none}
-.mobile-menu-links a::after{content:"→"}
+.mobile-menu-links a::after{content:"->"}
 .mobile-menu-links a[aria-current=page]{outline:1px solid var(--body);outline-offset:-1px}
 .mobile-menu-links a:hover{background:#294848}
 

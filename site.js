@@ -233,7 +233,7 @@
     dialog.innerHTML = `
       <div class="mobile-menu-inner">
         <p class="mobile-menu-title" id="mobile-menu-title">Where would you like to go?</p>
-        <button class="menu-close" type="button">Close menu ×</button>
+        <button class="menu-close" type="button">Close menu</button>
         <nav class="mobile-menu-links" aria-label="Mobile">
           ${links}
         </nav>
