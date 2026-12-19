@@ -4,9 +4,9 @@
     <title>denby.design Blog</title>
     <link>https://denby.design/blog.html</link>
     <atom:link href="https://denby.design/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Thoughts on UX, digital design, tech trends, and more from Denby Serrao-Arnot.</description>
+    <description>Denby Serrao-Arnot writes about designing software and using AI at work.</description>
     <language>en-au</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +1100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +1100</lastBuildDate>
     <item>
       <title>Reverse Sear Web Design</title>
       <link>https://denby.design/posts/reverse-sear-web-design.html</link>
@@ -21,7 +21,7 @@
       <guid>https://denby.design/posts/reliance-on-an-engine-that-runs-in-the-cloud.html</guid>
       <pubDate>Thu, 20 Aug 2026 00:00:00 +1000</pubDate>
       <category>Design &amp; AI</category>
-      <description>On shifting AI costs, changing model behaviour, and the risks of building business processes around engines you don&#8217;t control.</description>
+      <description>What happens when the AI tool your team relies on gets more expensive or starts giving you different answers?</description>
     </item>
     <item>
       <title>Embrace the em-dash, AI-maxxing</title>
@@ -29,7 +29,7 @@
       <guid>https://denby.design/posts/embrace-the-em-dash-ai-maxxing.html</guid>
       <pubDate>Thu, 11 Jun 2026 00:00:00 +1000</pubDate>
       <category>Design &amp; AI</category>
-      <description>On em-dashes, AI tells, corporate silence, and the bet that consumers will notice generated content before moving on.</description>
+      <description>I reckon brands are betting you’ll spot the AI, send a screenshot to a mate and get on with your day.</description>
     </item>
     <item>
       <title>The Road to AI Dorado</title>
@@ -37,7 +37,7 @@
       <guid>https://denby.design/posts/the-road-to-ai-dorado.html</guid>
       <pubDate>Thu, 21 May 2026 00:00:00 +1000</pubDate>
       <category>Design &amp; AI</category>
-      <description>Prompt-to-UI, design-to-code, MCP, Figma Make, and why the real prize might be a code-native design canvas where the product is already alive.</description>
+      <description>What if the button you moved three pixels in Figma was the one your customers actually clicked?</description>
     </item>
   </channel>
 </rss>

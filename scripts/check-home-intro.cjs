@@ -37,7 +37,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
         assert.ok(layout.ascii > 500);
 
         if (reducedMotion === "no-preference") {
-          await page.waitForFunction(() => document.getElementById("rotating-word").textContent === "a digital fixer");
+          await page.waitForFunction(() => document.getElementById("rotating-word").textContent === "a product designer");
         } else {
           assert.equal(await page.locator(".site-background").evaluate((video) => video.paused), true);
           assert.equal(await page.locator(".scroll-arrow").evaluate((arrow) => getComputedStyle(arrow).animationDuration), "1e-06s");

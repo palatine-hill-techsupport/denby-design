@@ -95,10 +95,9 @@
 
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const words = [
-      "a UX designer", "a digital fixer", "a systems untangler",
-      "a product-minded designer", "a prototype builder", "a friction finder",
-      "a curious generalist", "a design systems nerd",
-      "a practical problem-solver", "a wave-watcher"
+      "a UX designer", "a product designer", "a game developer",
+      "a prototype builder", "a design systems nerd",
+      "a bot builder", "a wave-watcher"
     ];
     let wordIndex = 0;
     let rotation;
