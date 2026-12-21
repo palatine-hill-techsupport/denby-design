@@ -201,7 +201,6 @@ body[data-page="amped"] #design-changes,
 body[data-page="amped"] #purpose,
 body[data-page="amped"] .next-project{padding-top:80px}
 body[data-page="amped"] .amped-family-layout{margin-top:56px}
-body[data-page="taixu"] #progress{padding-top:24px}
 body[data-page="taixu"] .next-project{padding-top:20px}
 
 .modal{position:fixed;inset:0;z-index:100;display:none;overflow-y:auto;align-items:flex-start;justify-content:center;background:rgba(6,25,27,.94);padding:40px 20px}
@@ -291,7 +290,6 @@ body[data-page="taixu"] .next-project{padding-top:20px}
   .blog-post-header h2{font-size:34px}
   .blog-post-body{font-size:17px}
   body[data-page="amped"] .amped-family-layout{margin-top:68px}
-  body[data-page="taixu"] #progress,
   body[data-page="taixu"] .next-project{padding-top:56px}
 }
 
